@@ -1,12 +1,12 @@
 # CIFAR-10 — Dropout Reproduction (Srivastava et al., JMLR 2014)
 
-PyTorch Table 4 convnet + Dropout on CIFAR-10 (Appendix B.2–B.3).
+PyTorch code for **Table 4** on CIFAR-10: convolutional network with Dropout (Appendix B.2), optional **GCN + ZCA** preprocessing (Appendix B.3). Reimplemented from the paper and http://www.cs.toronto.edu/~nitish/dropout/cifar10.pbtxt (not the original cuda-convnet release).
 
 ## Requirements
 
 - Python 3.12 recommended
 - NVIDIA GPU for full 200-epoch training
-- Files: `requirements.txt`, `smoke_test.py`; optional `logs/` from our runs
+- See `requirements.txt`
 
 ## Setup
 
