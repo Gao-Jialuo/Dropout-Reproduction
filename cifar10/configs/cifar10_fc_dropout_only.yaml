@@ -1,0 +1,36 @@
+# Table 4 对照：Dropout 仅在全连接层（论文 CIFAR-10 参考 ~14.32% error）
+
+dataset:
+  name: cifar10
+  num_classes: 10
+  data_dir: ./data
+
+model:
+  name: dropout_cifar_cnn
+  dropout_mode: fc_only
+  dropout_p: [0.1, 0.25, 0.25, 0.5, 0.5, 0.5]
+
+regularization:
+  max_norm_c: 4.0
+
+optimizer:
+  type: sgd
+  momentum: 0.95
+  weight_decay: 0.0
+  lr: 0.01
+  lr_input_scale: 0.1
+  lr_decay: inv
+  lr_decay_t: 200
+  batch_size: 128
+  epochs: 200
+
+train:
+  seed: 42
+  device: cuda
+  checkpoint_dir: checkpoints_fc_dropout_200
+  num_workers: 4
+
+preprocess:
+  mode: normalize
+  mean: [0.4914, 0.4822, 0.4465]
+  std: [0.2470, 0.2435, 0.2616]

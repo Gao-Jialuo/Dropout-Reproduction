@@ -1,0 +1,39 @@
+# B.3 对齐：每通道 GCN + ZCA，20 epoch 试跑（勿用 flat）
+
+dataset:
+  name: cifar10
+  num_classes: 10
+  data_dir: ./data
+
+model:
+  name: dropout_cifar_cnn
+  dropout_p: [0.1, 0.25, 0.25, 0.5, 0.5, 0.5]
+
+regularization:
+  max_norm_c: 4.0
+
+optimizer:
+  type: sgd
+  momentum: 0.95
+  weight_decay: 0.0
+  lr: 0.01
+  lr_input_scale: 0.1
+  lr_decay: inv
+  lr_decay_t: 200
+  batch_size: 128
+  epochs: 20
+
+train:
+  seed: 42
+  device: cuda
+  checkpoint_dir: checkpoints_gcn_zca_pilot_perch
+  num_workers: 4
+
+preprocess:
+  mode: gcn_zca
+  gcn_style: per_channel
+  gcn_scale: 55.0
+  zca_filter_bias: 0.1
+  zca_cache: cifar10_gcn_zca_fit_perch.npz
+  gcn_zca_arrays_cache: cifar10_gcn_zca_tensors_perch.npz
+  gcn_zca_precompute: true

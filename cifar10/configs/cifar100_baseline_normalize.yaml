@@ -1,0 +1,35 @@
+# CIFAR-100：结构同 CIFAR-10（附录 B.3），100 类；论文 Table 4 ~37.2% error（全层 Dropout）
+
+dataset:
+  name: cifar100
+  num_classes: 100
+  data_dir: ./data
+
+model:
+  name: dropout_cifar_cnn
+  dropout_p: [0.1, 0.25, 0.25, 0.5, 0.5, 0.5]
+
+regularization:
+  max_norm_c: 4.0
+
+optimizer:
+  type: sgd
+  momentum: 0.95
+  weight_decay: 0.0
+  lr: 0.01
+  lr_input_scale: 0.1
+  lr_decay: inv
+  lr_decay_t: 200
+  batch_size: 128
+  epochs: 200
+
+train:
+  seed: 42
+  device: cuda
+  checkpoint_dir: checkpoints_cifar100_norm
+  num_workers: 4
+
+preprocess:
+  mode: normalize
+  mean: [0.5071, 0.4867, 0.4408]
+  std: [0.2675, 0.2565, 0.2761]

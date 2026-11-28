@@ -1,0 +1,201 @@
+Epoch 1/200 | lr=[0.00100,0.00995] | train_loss=1.9795 |test_loss=1.6119 | test_acc=41.66%
+Epoch 2/200 | lr=[0.00099,0.00990] | train_loss=1.6311 |test_loss=1.3558 | test_acc=51.49%
+Epoch 3/200 | lr=[0.00099,0.00985] | train_loss=1.4805 |test_loss=1.2300 | test_acc=58.79%
+Epoch 4/200 | lr=[0.00098,0.00980] | train_loss=1.3556 |test_loss=1.1088 | test_acc=61.81%
+Epoch 5/200 | lr=[0.00098,0.00976] | train_loss=1.2574 |test_loss=1.1045 | test_acc=62.08%
+Epoch 6/200 | lr=[0.00097,0.00971] | train_loss=1.1742 |test_loss=0.9213 | test_acc=68.92%
+Epoch 7/200 | lr=[0.00097,0.00966] | train_loss=1.1076 |test_loss=0.9132 | test_acc=68.53%
+Epoch 8/200 | lr=[0.00096,0.00962] | train_loss=1.0614 |test_loss=0.8544 | test_acc=71.46%
+
+Epoch 9/200 | lr=[0.00096,0.00957] | train_loss=1.0210 |test_loss=0.8232 | test_acc=71.45%
+Epoch 10/200 | lr=[0.00095,0.00952] | train_loss=0.9810 | test_loss=0.7659 | test_acc=73.94%
+Epoch 11/200 | lr=[0.00095,0.00948] | train_loss=0.9427 | test_loss=0.7591 | test_acc=74.34%
+Epoch 12/200 | lr=[0.00094,0.00943] | train_loss=0.9280 | test_loss=0.7712 | test_acc=73.45%
+Epoch 13/200 | lr=[0.00094,0.00939] | train_loss=0.8859 | test_loss=0.7217 | test_acc=75.49%
+Epoch 14/200 | lr=[0.00093,0.00935] | train_loss=0.8663 | test_loss=0.7077 | test_acc=76.32%
+Epoch 15/200 | lr=[0.00093,0.00930] | train_loss=0.8486 | test_loss=0.6945 | test_acc=76.35%
+Epoch 16/200 | lr=[0.00093,0.00926] | train_loss=0.8250 | test_loss=0.6979 | test_acc=76.22%
+Epoch 17/200 | lr=[0.00092,0.00922] | train_loss=0.8017 | test_loss=0.6695 | test_acc=76.88%
+Epoch 18/200 | lr=[0.00092,0.00917] | train_loss=0.7877 | test_loss=0.6539 | test_acc=77.83%
+Epoch 19/200 | lr=[0.00091,0.00913] | train_loss=0.7664 | test_loss=0.6585 | test_acc=77.56%
+Epoch 20/200 | lr=[0.00091,0.00909] | train_loss=0.7580 | test_loss=0.6502 | test_acc=78.27%
+Epoch 21/200 | lr=[0.00090,0.00905] | train_loss=0.7432 | test_loss=0.6583 | test_acc=77.88%
+Epoch 22/200 | lr=[0.00090,0.00901] | train_loss=0.7342 | test_loss=0.6374 | test_acc=78.10%
+Epoch 23/200 | lr=[0.00090,0.00897] | train_loss=0.7163 | test_loss=0.6486 | test_acc=77.71%
+Epoch 24/200 | lr=[0.00089,0.00893] | train_loss=0.6971 | test_loss=0.6134 | test_acc=79.11%
+Epoch 25/200 | lr=[0.00089,0.00889] | train_loss=0.6887 | test_loss=0.6125 | test_acc=79.30%
+Epoch 26/200 | lr=[0.00088,0.00885] | train_loss=0.6834 | test_loss=0.6090 | test_acc=79.29%
+Epoch 27/200 | lr=[0.00088,0.00881] | train_loss=0.6661 | test_loss=0.5974 | test_acc=79.85%
+Epoch 28/200 | lr=[0.00088,0.00877] | train_loss=0.6590 | test_loss=0.6103 | test_acc=79.70%
+Epoch 29/200 | lr=[0.00087,0.00873] | train_loss=0.6624 | test_loss=0.5950 | test_acc=79.47%
+Epoch 30/200 | lr=[0.00087,0.00870] | train_loss=0.6377 | test_loss=0.5885 | test_acc=80.07%
+Epoch 31/200 | lr=[0.00087,0.00866] | train_loss=0.6265 | test_loss=0.5798 | test_acc=80.37%
+Epoch 32/200 | lr=[0.00086,0.00862] | train_loss=0.6313 | test_loss=0.5870 | test_acc=80.05%
+Epoch 33/200 | lr=[0.00086,0.00858] | train_loss=0.6070 | test_loss=0.5919 | test_acc=80.35%
+Epoch 34/200 | lr=[0.00085,0.00855] | train_loss=0.6003 | test_loss=0.5711 | test_acc=80.45%
+Epoch 35/200 | lr=[0.00085,0.00851] | train_loss=0.6053 | test_loss=0.5901 | test_acc=79.95%
+Epoch 36/200 | lr=[0.00085,0.00847] | train_loss=0.5889 | test_loss=0.5836 | test_acc=80.49%
+Epoch 37/200 | lr=[0.00084,0.00844] | train_loss=0.5827 | test_loss=0.5713 | test_acc=80.39%
+Epoch 38/200 | lr=[0.00084,0.00840] | train_loss=0.5746 | test_loss=0.5780 | test_acc=80.67%
+Epoch 39/200 | lr=[0.00084,0.00837] | train_loss=0.5717 | test_loss=0.5634 | test_acc=81.00%
+Epoch 40/200 | lr=[0.00083,0.00833] | train_loss=0.5618 | test_loss=0.5573 | test_acc=81.59%
+Epoch 41/200 | lr=[0.00083,0.00830] | train_loss=0.5597 | test_loss=0.5642 | test_acc=81.06%
+Epoch 42/200 | lr=[0.00083,0.00826] | train_loss=0.5527 | test_loss=0.5547 | test_acc=81.60%
+Epoch 43/200 | lr=[0.00082,0.00823] | train_loss=0.5433 | test_loss=0.5740 | test_acc=80.90%
+Epoch 44/200 | lr=[0.00082,0.00820] | train_loss=0.5358 | test_loss=0.5576 | test_acc=81.37%
+Epoch 45/200 | lr=[0.00082,0.00816] | train_loss=0.5346 | test_loss=0.5541 | test_acc=81.57%
+Epoch 46/200 | lr=[0.00081,0.00813] | train_loss=0.5259 | test_loss=0.5490 | test_acc=81.47%
+Epoch 47/200 | lr=[0.00081,0.00810] | train_loss=0.5196 | test_loss=0.5382 | test_acc=82.11%
+Epoch 48/200 | lr=[0.00081,0.00806] | train_loss=0.5073 | test_loss=0.5450 | test_acc=81.81%
+Epoch 49/200 | lr=[0.00080,0.00803] | train_loss=0.5135 | test_loss=0.5457 | test_acc=81.85%
+Epoch 50/200 | lr=[0.00080,0.00800] | train_loss=0.4958 | test_loss=0.5579 | test_acc=81.16%
+Epoch 51/200 | lr=[0.00080,0.00797] | train_loss=0.5016 | test_loss=0.5554 | test_acc=81.34%
+Epoch 52/200 | lr=[0.00079,0.00794] | train_loss=0.4889 | test_loss=0.5494 | test_acc=81.88%
+Epoch 53/200 | lr=[0.00079,0.00791] | train_loss=0.4878 | test_loss=0.5487 | test_acc=81.91%
+Epoch 54/200 | lr=[0.00079,0.00787] | train_loss=0.4804 | test_loss=0.5549 | test_acc=81.50%
+Epoch 55/200 | lr=[0.00078,0.00784] | train_loss=0.4799 | test_loss=0.5415 | test_acc=81.84%
+Epoch 56/200 | lr=[0.00078,0.00781] | train_loss=0.4751 | test_loss=0.5406 | test_acc=81.66%
+Epoch 57/200 | lr=[0.00078,0.00778] | train_loss=0.4696 | test_loss=0.5482 | test_acc=81.67%
+Epoch 58/200 | lr=[0.00078,0.00775] | train_loss=0.4693 | test_loss=0.5380 | test_acc=82.03%
+Epoch 59/200 | lr=[0.00077,0.00772] | train_loss=0.4558 | test_loss=0.5392 | test_acc=82.33%
+Epoch 60/200 | lr=[0.00077,0.00769] | train_loss=0.4637 | test_loss=0.5284 | test_acc=82.23%
+Epoch 61/200 | lr=[0.00077,0.00766] | train_loss=0.4603 | test_loss=0.5352 | test_acc=82.05%
+Epoch 62/200 | lr=[0.00076,0.00763] | train_loss=0.4472 | test_loss=0.5437 | test_acc=82.05%
+Epoch 63/200 | lr=[0.00076,0.00760] | train_loss=0.4512 | test_loss=0.5267 | test_acc=82.35%
+Epoch 64/200 | lr=[0.00076,0.00758] | train_loss=0.4425 | test_loss=0.5450 | test_acc=82.26%
+Epoch 65/200 | lr=[0.00075,0.00755] | train_loss=0.4353 | test_loss=0.5389 | test_acc=82.44%
+Epoch 66/200 | lr=[0.00075,0.00752] | train_loss=0.4409 | test_loss=0.5433 | test_acc=82.16%
+Epoch 67/200 | lr=[0.00075,0.00749] | train_loss=0.4349 | test_loss=0.5340 | test_acc=82.38%
+Epoch 68/200 | lr=[0.00075,0.00746] | train_loss=0.4262 | test_loss=0.5301 | test_acc=82.38%
+Epoch 69/200 | lr=[0.00074,0.00743] | train_loss=0.4261 | test_loss=0.5440 | test_acc=82.10%
+Epoch 70/200 | lr=[0.00074,0.00741] | train_loss=0.4195 | test_loss=0.5354 | test_acc=82.42%
+Epoch 71/200 | lr=[0.00074,0.00738] | train_loss=0.4132 | test_loss=0.5260 | test_acc=82.77%
+Epoch 72/200 | lr=[0.00074,0.00735] | train_loss=0.4100 | test_loss=0.5442 | test_acc=82.26%
+Epoch 73/200 | lr=[0.00073,0.00733] | train_loss=0.4108 | test_loss=0.5198 | test_acc=82.55%
+Epoch 74/200 | lr=[0.00073,0.00730] | train_loss=0.4118 | test_loss=0.5367 | test_acc=82.20%
+Epoch 75/200 | lr=[0.00073,0.00727] | train_loss=0.4052 | test_loss=0.5399 | test_acc=82.37%
+Epoch 76/200 | lr=[0.00072,0.00725] | train_loss=0.4073 | test_loss=0.5536 | test_acc=81.94%
+Epoch 77/200 | lr=[0.00072,0.00722] | train_loss=0.3955 | test_loss=0.5359 | test_acc=82.53%
+Epoch 78/200 | lr=[0.00072,0.00719] | train_loss=0.3987 | test_loss=0.5311 | test_acc=82.61%
+Epoch 79/200 | lr=[0.00072,0.00717] | train_loss=0.3894 | test_loss=0.5344 | test_acc=82.33%
+Epoch 80/200 | lr=[0.00071,0.00714] | train_loss=0.3908 | test_loss=0.5404 | test_acc=82.82%
+Epoch 81/200 | lr=[0.00071,0.00712] | train_loss=0.3814 | test_loss=0.5374 | test_acc=82.41%
+Epoch 82/200 | lr=[0.00071,0.00709] | train_loss=0.3800 | test_loss=0.5264 | test_acc=82.95%
+Epoch 83/200 | lr=[0.00071,0.00707] | train_loss=0.3790 | test_loss=0.5285 | test_acc=82.79%
+Epoch 84/200 | lr=[0.00070,0.00704] | train_loss=0.3776 | test_loss=0.5224 | test_acc=83.21%
+Epoch 85/200 | lr=[0.00070,0.00702] | train_loss=0.3768 | test_loss=0.5174 | test_acc=83.18%
+Epoch 86/200 | lr=[0.00070,0.00699] | train_loss=0.3700 | test_loss=0.5520 | test_acc=82.49%
+Epoch 87/200 | lr=[0.00070,0.00697] | train_loss=0.3686 | test_loss=0.5287 | test_acc=83.21%
+Epoch 88/200 | lr=[0.00069,0.00694] | train_loss=0.3566 | test_loss=0.5365 | test_acc=82.77%
+Epoch 89/200 | lr=[0.00069,0.00692] | train_loss=0.3645 | test_loss=0.5284 | test_acc=83.08%
+Epoch 90/200 | lr=[0.00069,0.00690] | train_loss=0.3582 | test_loss=0.5275 | test_acc=82.93%
+Epoch 91/200 | lr=[0.00069,0.00687] | train_loss=0.3506 | test_loss=0.5351 | test_acc=83.09%
+Epoch 92/200 | lr=[0.00068,0.00685] | train_loss=0.3563 | test_loss=0.5321 | test_acc=82.90%
+Epoch 93/200 | lr=[0.00068,0.00683] | train_loss=0.3574 | test_loss=0.5362 | test_acc=82.70%
+Epoch 94/200 | lr=[0.00068,0.00680] | train_loss=0.3493 | test_loss=0.5387 | test_acc=82.89%
+Epoch 95/200 | lr=[0.00068,0.00678] | train_loss=0.3482 | test_loss=0.5328 | test_acc=83.06%
+Epoch 96/200 | lr=[0.00068,0.00676] | train_loss=0.3513 | test_loss=0.5454 | test_acc=82.50%
+Epoch 97/200 | lr=[0.00067,0.00673] | train_loss=0.3458 | test_loss=0.5269 | test_acc=82.89%
+Epoch 98/200 | lr=[0.00067,0.00671] | train_loss=0.3403 | test_loss=0.5337 | test_acc=82.53%
+Epoch 99/200 | lr=[0.00067,0.00669] | train_loss=0.3418 | test_loss=0.5261 | test_acc=83.11%
+Epoch 100/200 | lr=[0.00067,0.00667] | train_loss=0.3344| test_loss=0.5306 | test_acc=82.96%
+Epoch 101/200 | lr=[0.00066,0.00664] | train_loss=0.3400| test_loss=0.5445 | test_acc=83.06%
+Epoch 102/200 | lr=[0.00066,0.00662] | train_loss=0.3335| test_loss=0.5495 | test_acc=82.51%
+Epoch 103/200 | lr=[0.00066,0.00660] | train_loss=0.3331| test_loss=0.5348 | test_acc=83.09%
+Epoch 104/200 | lr=[0.00066,0.00658] | train_loss=0.3291| test_loss=0.5306 | test_acc=83.32%
+Epoch 105/200 | lr=[0.00066,0.00656] | train_loss=0.3195| test_loss=0.5365 | test_acc=83.00%
+Epoch 106/200 | lr=[0.00065,0.00654] | train_loss=0.3252| test_loss=0.5450 | test_acc=82.84%
+Epoch 107/200 | lr=[0.00065,0.00651] | train_loss=0.3240| test_loss=0.5393 | test_acc=82.66%
+Epoch 108/200 | lr=[0.00065,0.00649] | train_loss=0.3204| test_loss=0.5331 | test_acc=82.96%
+Epoch 109/200 | lr=[0.00065,0.00647] | train_loss=0.3138| test_loss=0.5512 | test_acc=82.93%
+Epoch 110/200 | lr=[0.00065,0.00645] | train_loss=0.3137| test_loss=0.5335 | test_acc=83.40%
+Epoch 111/200 | lr=[0.00064,0.00643] | train_loss=0.3171| test_loss=0.5295 | test_acc=83.15%
+Epoch 112/200 | lr=[0.00064,0.00641] | train_loss=0.3140| test_loss=0.5419 | test_acc=83.06%
+Epoch 113/200 | lr=[0.00064,0.00639] | train_loss=0.3144| test_loss=0.5372 | test_acc=83.09%
+Epoch 114/200 | lr=[0.00064,0.00637] | train_loss=0.3113| test_loss=0.5302 | test_acc=83.41%
+Epoch 115/200 | lr=[0.00063,0.00635] | train_loss=0.3038| test_loss=0.5365 | test_acc=83.03%
+Epoch 116/200 | lr=[0.00063,0.00633] | train_loss=0.3006| test_loss=0.5293 | test_acc=83.74%
+Epoch 117/200 | lr=[0.00063,0.00631] | train_loss=0.2967| test_loss=0.5417 | test_acc=83.08%
+Epoch 118/200 | lr=[0.00063,0.00629] | train_loss=0.3032| test_loss=0.5345 | test_acc=83.28%
+Epoch 119/200 | lr=[0.00063,0.00627] | train_loss=0.2983| test_loss=0.5322 | test_acc=82.65%
+Epoch 120/200 | lr=[0.00063,0.00625] | train_loss=0.2986| test_loss=0.5311 | test_acc=83.34%
+Epoch 121/200 | lr=[0.00062,0.00623] | train_loss=0.2908| test_loss=0.5269 | test_acc=83.48%
+Epoch 122/200 | lr=[0.00062,0.00621] | train_loss=0.2908| test_loss=0.5423 | test_acc=83.23%
+Epoch 123/200 | lr=[0.00062,0.00619] | train_loss=0.2917| test_loss=0.5379 | test_acc=83.10%
+Epoch 124/200 | lr=[0.00062,0.00617] | train_loss=0.2884| test_loss=0.5306 | test_acc=83.20%
+Epoch 125/200 | lr=[0.00062,0.00615] | train_loss=0.2885| test_loss=0.5411 | test_acc=83.13%
+Epoch 126/200 | lr=[0.00061,0.00613] | train_loss=0.2892| test_loss=0.5345 | test_acc=83.15%
+Epoch 127/200 | lr=[0.00061,0.00612] | train_loss=0.2892| test_loss=0.5412 | test_acc=83.30%
+Epoch 128/200 | lr=[0.00061,0.00610] | train_loss=0.2836| test_loss=0.5415 | test_acc=83.13%
+Epoch 129/200 | lr=[0.00061,0.00608] | train_loss=0.2823| test_loss=0.5415 | test_acc=82.97%
+Epoch 130/200 | lr=[0.00061,0.00606] | train_loss=0.2814| test_loss=0.5252 | test_acc=83.60%
+Epoch 131/200 | lr=[0.00060,0.00604] | train_loss=0.2798| test_loss=0.5356 | test_acc=83.27%
+Epoch 132/200 | lr=[0.00060,0.00602] | train_loss=0.2770| test_loss=0.5319 | test_acc=83.36%
+Epoch 133/200 | lr=[0.00060,0.00601] | train_loss=0.2735| test_loss=0.5457 | test_acc=83.24%
+Epoch 134/200 | lr=[0.00060,0.00599] | train_loss=0.2719| test_loss=0.5364 | test_acc=83.21%
+Epoch 135/200 | lr=[0.00060,0.00597] | train_loss=0.2762| test_loss=0.5259 | test_acc=83.42%
+Epoch 136/200 | lr=[0.00060,0.00595] | train_loss=0.2681| test_loss=0.5339 | test_acc=83.37%
+Epoch 137/200 | lr=[0.00059,0.00593] | train_loss=0.2694| test_loss=0.5302 | test_acc=83.44%
+Epoch 138/200 | lr=[0.00059,0.00592] | train_loss=0.2657| test_loss=0.5264 | test_acc=83.64%
+Epoch 139/200 | lr=[0.00059,0.00590] | train_loss=0.2694| test_loss=0.5352 | test_acc=83.28%
+Epoch 140/200 | lr=[0.00059,0.00588] | train_loss=0.2680| test_loss=0.5439 | test_acc=83.09%
+Epoch 141/200 | lr=[0.00059,0.00587] | train_loss=0.2663| test_loss=0.5460 | test_acc=82.86%
+Epoch 142/200 | lr=[0.00058,0.00585] | train_loss=0.2640| test_loss=0.5404 | test_acc=82.98%
+Epoch 143/200 | lr=[0.00058,0.00583] | train_loss=0.2613| test_loss=0.5411 | test_acc=83.42%
+Epoch 144/200 | lr=[0.00058,0.00581] | train_loss=0.2594| test_loss=0.5394 | test_acc=83.53%
+Epoch 145/200 | lr=[0.00058,0.00580] | train_loss=0.2589| test_loss=0.5219 | test_acc=83.65%
+Epoch 146/200 | lr=[0.00058,0.00578] | train_loss=0.2575| test_loss=0.5371 | test_acc=83.40%
+Epoch 147/200 | lr=[0.00058,0.00576] | train_loss=0.2548| test_loss=0.5477 | test_acc=82.98%
+Epoch 148/200 | lr=[0.00057,0.00575] | train_loss=0.2570| test_loss=0.5459 | test_acc=83.48%
+Epoch 149/200 | lr=[0.00057,0.00573] | train_loss=0.2586| test_loss=0.5173 | test_acc=83.86%
+Epoch 150/200 | lr=[0.00057,0.00571] | train_loss=0.2547| test_loss=0.5300 | test_acc=83.59%
+Epoch 151/200 | lr=[0.00057,0.00570] | train_loss=0.2481| test_loss=0.5560 | test_acc=83.36%
+Epoch 152/200 | lr=[0.00057,0.00568] | train_loss=0.2495| test_loss=0.5373 | test_acc=83.58%
+Epoch 153/200 | lr=[0.00057,0.00567] | train_loss=0.2464| test_loss=0.5390 | test_acc=83.44%
+Epoch 154/200 | lr=[0.00056,0.00565] | train_loss=0.2458| test_loss=0.5475 | test_acc=83.35%
+Epoch 155/200 | lr=[0.00056,0.00563] | train_loss=0.2461| test_loss=0.5301 | test_acc=83.64%
+Epoch 156/200 | lr=[0.00056,0.00562] | train_loss=0.2426| test_loss=0.5400 | test_acc=83.26%
+Epoch 157/200 | lr=[0.00056,0.00560] | train_loss=0.2399| test_loss=0.5368 | test_acc=83.13%
+Epoch 158/200 | lr=[0.00056,0.00559] | train_loss=0.2421| test_loss=0.5358 | test_acc=83.53%
+Epoch 159/200 | lr=[0.00056,0.00557] | train_loss=0.2473| test_loss=0.5283 | test_acc=83.78%
+Epoch 160/200 | lr=[0.00056,0.00556] | train_loss=0.2387| test_loss=0.5432 | test_acc=83.55%
+Epoch 161/200 | lr=[0.00055,0.00554] | train_loss=0.2368| test_loss=0.5492 | test_acc=83.51%
+Epoch 162/200 | lr=[0.00055,0.00552] | train_loss=0.2320| test_loss=0.5446 | test_acc=83.40%
+Epoch 163/200 | lr=[0.00055,0.00551] | train_loss=0.2285| test_loss=0.5608 | test_acc=83.27%
+Epoch 164/200 | lr=[0.00055,0.00549] | train_loss=0.2323| test_loss=0.5401 | test_acc=83.71%
+Epoch 165/200 | lr=[0.00055,0.00548] | train_loss=0.2327| test_loss=0.5384 | test_acc=83.78%
+Epoch 166/200 | lr=[0.00055,0.00546] | train_loss=0.2367| test_loss=0.5326 | test_acc=83.65%
+Epoch 167/200 | lr=[0.00054,0.00545] | train_loss=0.2304| test_loss=0.5353 | test_acc=83.78%
+Epoch 168/200 | lr=[0.00054,0.00543] | train_loss=0.2265| test_loss=0.5434 | test_acc=83.45%
+Epoch 169/200 | lr=[0.00054,0.00542] | train_loss=0.2322| test_loss=0.5414 | test_acc=83.45%
+Epoch 170/200 | lr=[0.00054,0.00541] | train_loss=0.2341| test_loss=0.5504 | test_acc=83.25%
+Epoch 171/200 | lr=[0.00054,0.00539] | train_loss=0.2179| test_loss=0.5579 | test_acc=83.39%
+Epoch 172/200 | lr=[0.00054,0.00538] | train_loss=0.2198| test_loss=0.5419 | test_acc=83.68%
+Epoch 173/200 | lr=[0.00054,0.00536] | train_loss=0.2198| test_loss=0.5398 | test_acc=83.58%
+Epoch 174/200 | lr=[0.00053,0.00535] | train_loss=0.2212| test_loss=0.5476 | test_acc=83.65%
+Epoch 175/200 | lr=[0.00053,0.00533] | train_loss=0.2252| test_loss=0.5411 | test_acc=83.63%
+Epoch 176/200 | lr=[0.00053,0.00532] | train_loss=0.2252| test_loss=0.5306 | test_acc=83.82%
+Epoch 177/200 | lr=[0.00053,0.00531] | train_loss=0.2173| test_loss=0.5295 | test_acc=83.81%
+Epoch 178/200 | lr=[0.00053,0.00529] | train_loss=0.2149| test_loss=0.5465 | test_acc=83.62%
+Epoch 179/200 | lr=[0.00053,0.00528] | train_loss=0.2109| test_loss=0.5516 | test_acc=83.71%
+Epoch 180/200 | lr=[0.00053,0.00526] | train_loss=0.2169| test_loss=0.5357 | test_acc=83.65%
+Epoch 181/200 | lr=[0.00052,0.00525] | train_loss=0.2153| test_loss=0.5478 | test_acc=83.54%
+Epoch 182/200 | lr=[0.00052,0.00524] | train_loss=0.2176| test_loss=0.5449 | test_acc=83.72%
+Epoch 183/200 | lr=[0.00052,0.00522] | train_loss=0.2171| test_loss=0.5383 | test_acc=83.68%
+Epoch 184/200 | lr=[0.00052,0.00521] | train_loss=0.2125| test_loss=0.5443 | test_acc=83.80%
+Epoch 185/200 | lr=[0.00052,0.00519] | train_loss=0.2084| test_loss=0.5499 | test_acc=83.51%
+Epoch 186/200 | lr=[0.00052,0.00518] | train_loss=0.2116| test_loss=0.5482 | test_acc=84.17%
+Epoch 187/200 | lr=[0.00052,0.00517] | train_loss=0.2102| test_loss=0.5471 | test_acc=83.56%
+Epoch 188/200 | lr=[0.00052,0.00515] | train_loss=0.2083| test_loss=0.5452 | test_acc=83.59%
+Epoch 189/200 | lr=[0.00051,0.00514] | train_loss=0.2052| test_loss=0.5472 | test_acc=83.53%
+Epoch 190/200 | lr=[0.00051,0.00513] | train_loss=0.2025| test_loss=0.5473 | test_acc=83.34%
+Epoch 191/200 | lr=[0.00051,0.00512] | train_loss=0.2026| test_loss=0.5650 | test_acc=83.22%
+Epoch 192/200 | lr=[0.00051,0.00510] | train_loss=0.2006| test_loss=0.5570 | test_acc=83.58%
+Epoch 193/200 | lr=[0.00051,0.00509] | train_loss=0.2038| test_loss=0.5433 | test_acc=83.80%
+Epoch 194/200 | lr=[0.00051,0.00508] | train_loss=0.2044| test_loss=0.5386 | test_acc=83.89%
+Epoch 195/200 | lr=[0.00051,0.00506] | train_loss=0.2066| test_loss=0.5391 | test_acc=83.86%
+Epoch 196/200 | lr=[0.00051,0.00505] | train_loss=0.1984| test_loss=0.5487 | test_acc=83.59%
+Epoch 197/200 | lr=[0.00050,0.00504] | train_loss=0.1996| test_loss=0.5492 | test_acc=83.70%
+Epoch 198/200 | lr=[0.00050,0.00503] | train_loss=0.1999| test_loss=0.5499 | test_acc=83.67%
+Epoch 199/200 | lr=[0.00050,0.00501] | train_loss=0.1973| test_loss=0.5692 | test_acc=83.39%
+Epoch 200/200 | lr=[0.00050,0.00500] | train_loss=0.1951| test_loss=0.5686 | test_acc=83.03%

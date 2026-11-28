@@ -1,0 +1,51 @@
+# Dropout 论文 CIFAR-10 复现（§6.1.3 + 附录 B.3）
+
+dataset:
+  name: cifar10
+  num_classes: 10
+  data_dir: ./data
+
+model:
+  name: dropout_cifar_cnn
+  conv_channels: [96, 128, 256]
+  conv_kernel: 5
+  conv_stride: 1
+  conv_padding: 2
+  pool_kernel: 3
+  pool_stride: 2
+  fc_hidden: [2048, 2048]
+  activation: relu
+  dropout_retain: [0.9, 0.75, 0.75, 0.5, 0.5, 0.5]
+  dropout_p: [0.1, 0.25, 0.25, 0.5, 0.5, 0.5]
+
+regularization:
+  max_norm_c: 4.0
+
+optimizer:
+  type: sgd
+  momentum: 0.95
+  weight_decay: 0.0
+  lr: 0.01
+  lr_input_scale: 0.1
+  lr_decay: inv
+  lr_decay_t: 200
+  batch_size: 128
+  epochs: 200
+
+train:
+  seed: 42
+  device: cuda
+  checkpoint_dir: checkpoints
+  num_workers: 4
+
+preprocess:
+  mode: gcn_zca
+  gcn_style: per_channel
+  gcn_scale: 55.0
+  zca_filter_bias: 0.1
+  zca_cache: cifar10_gcn_zca_fit_perch.npz
+  gcn_zca_arrays_cache: cifar10_gcn_zca_tensors_perch.npz
+  gcn_zca_precompute: true
+  # 消融：改 mode 为 normalize 或使用 configs/cifar10_baseline_normalize.yaml
+  mean: [0.4914, 0.4822, 0.4465]
+  std: [0.2470, 0.2435, 0.2616]
