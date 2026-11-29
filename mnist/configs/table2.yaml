@@ -1,0 +1,98 @@
+# Dropout paper Section 6.1.1 MNIST — Table 2 reproduction configs
+# Paper setup (Appendix B.1): dropout nets use hidden p=0.5, input p=0.8,
+#                   momentum=0.95, max-norm c=2 (Fig. 4 / Table 2)
+# 1M weight updates; batch_size=100.
+
+# Shared defaults (overridable per experiment)
+defaults:
+  in_dim: 784
+  n_classes: 10
+  batch_size: 100
+  n_updates: 1000000        # paper setting; reduce for debugging
+  momentum: 0.95
+  max_norm_c: 2             # None disables max-norm
+  p_hidden: 0.5             # retain prob; None disables dropout
+  p_input: 0.8              # retain prob; None disables input dropout
+  init: auto
+  seed: 0
+  eval_every: 5000          # evaluate every N steps (for training curves)
+  log_every: 1000
+
+# Seven experiments corresponding to the seven rows of Table 2
+experiments:
+  exp1_standard_logistic_800:
+    label: "Standard NN (Logistic, 2L 800)"
+    paper_error: 1.60
+    hidden_layers: [800, 800]
+    activation: logistic
+    p_hidden: null           # no dropout
+    p_input: null
+    max_norm_c: null
+    lr: 0.1                  # smaller LR for the standard net
+    init: xavier
+
+  exp2_dropout_logistic_1024:
+    label: "Dropout NN (Logistic, 3L 1024)"
+    paper_error: 1.35
+    hidden_layers: [1024, 1024, 1024]
+    activation: logistic
+    p_hidden: 0.5
+    p_input: 0.8
+    max_norm_c: null
+    lr: 0.05                # from LR sweep: logistic + dropout
+    init: xavier
+
+  exp3_dropout_relu_1024:
+    label: "Dropout NN (ReLU, 3L 1024)"
+    paper_error: 1.25
+    hidden_layers: [1024, 1024, 1024]
+    activation: relu
+    p_hidden: 0.5
+    p_input: 0.8
+    max_norm_c: null
+    lr: 1.0
+    init: he
+
+  exp4_dropout_relu_maxnorm_1024:
+    label: "Dropout+maxnorm (ReLU, 3L 1024)"
+    paper_error: 1.06
+    hidden_layers: [1024, 1024, 1024]
+    activation: relu
+    p_hidden: 0.5
+    p_input: 0.8
+    max_norm_c: 2
+    lr: 0.01                # from LR sweep (0.01 best; larger values unstable)
+    init: he
+
+  exp5_dropout_relu_maxnorm_2048:
+    label: "Dropout+maxnorm (ReLU, 3L 2048)"
+    paper_error: 1.04
+    hidden_layers: [2048, 2048, 2048]
+    activation: relu
+    p_hidden: 0.5
+    p_input: 0.8
+    max_norm_c: 2
+    lr: 1.0
+    init: he
+
+  exp6_dropout_relu_maxnorm_4096:
+    label: "Dropout+maxnorm (ReLU, 2L 4096)"
+    paper_error: 1.01
+    hidden_layers: [4096, 4096]
+    activation: relu
+    p_hidden: 0.5
+    p_input: 0.8
+    max_norm_c: 2
+    lr: 0.01                # same recipe as exp4
+    init: he
+
+  exp7_dropout_relu_maxnorm_8192:
+    label: "Dropout+maxnorm (ReLU, 2L 8192)"
+    paper_error: 0.95
+    hidden_layers: [8192, 8192]
+    activation: relu
+    p_hidden: 0.5
+    p_input: 0.8
+    max_norm_c: 2
+    lr: 1.0
+    init: he

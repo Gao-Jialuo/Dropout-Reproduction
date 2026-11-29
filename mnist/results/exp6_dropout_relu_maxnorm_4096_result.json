@@ -1,0 +1,10 @@
+{
+  "exp_name": "exp6_dropout_relu_maxnorm_4096",
+  "label": "Dropout+maxnorm (ReLU, 2L 4096)",
+  "paper_error": 1.01,
+  "final_test_error": 1.1299999999999977,
+  "best_test_error": 0.9099999999999997,
+  "n_params": 20037642,
+  "n_updates": 1000000,
+  "time_min": 112.26119813124339
+}

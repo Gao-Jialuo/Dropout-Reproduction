@@ -1,0 +1,10 @@
+{
+  "exp_name": "exp2_dropout_logistic_1024",
+  "label": "Dropout NN (Logistic, 3L 1024)",
+  "paper_error": 1.35,
+  "final_test_error": 1.0099999999999998,
+  "best_test_error": 0.9600000000000053,
+  "n_params": 2913290,
+  "n_updates": 1000000,
+  "time_min": 77.71763249238332
+}
