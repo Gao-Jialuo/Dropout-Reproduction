@@ -23,7 +23,8 @@ Each directory is one experiment. Setup, commands, and saved outputs are in that
 | CIFAR-10, all layers, GCN+ZCA | 12.61 | 15.28 |
 | Free Spoken Digit, drop rate 0 / 0.3 | — | 0.93 ± 0.11 / 0.93 ± 0.11 |
 | Reuters-21578, drop rate 0 / 0.3 | — | 8.51 ± 0.11 / 8.47 ± 0.19 |
-Speech and text use a drop probability. In the MNIST code, `p` is the paper's retain probability and is converted with `drop = 1 - p`.
-Full schedules for MNIST, SVHN, and CIFAR-10 need a GPU. From `Spoken+Reuters/`, unzip the two archives, then:
+## Running
+MNIST, SVHN, and CIFAR-10 each have their own README. The full schedules need a GPU.
+Speech and text are one script. From `Spoken+Reuters/`, unzip `reuters21578.zip` and `free-spoken-digit-dataset.zip`, then:
 ```bash
 python "Spoken+Reuters.py"
